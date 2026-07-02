@@ -4,14 +4,14 @@ import { doc, getFirestore, setDoc, Firestore } from "firebase/firestore";
 import { getAnalytics, Analytics, logEvent as _logEvent, setAnalyticsCollectionEnabled } from "firebase/analytics";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCo3rP4Mx-zko1L2GrhErHo9QN_PbhF95s",
-  authDomain: "fir-acd64.firebaseapp.com",
-  databaseURL: "https://fir-acd64-default-rtdb.firebaseio.com",
-  projectId: "fir-acd64",
-  storageBucket: "fir-acd64.firebasestorage.app",
-  messagingSenderId: "1042218830914",
-  appId: "1:1042218830914:web:847c8200826e8e655971db",
-  measurementId: "G-V4YS80EDX8"
+  apiKey: "AIzaSyCdDLi4ZUakPYODDK5rCWf0NUeU_eMmKEA",
+  authDomain: "newtmn-945ee.firebaseapp.com",
+  databaseURL: "https://newtmn-945ee-default-rtdb.firebaseio.com",
+  projectId: "newtmn-945ee",
+  storageBucket: "newtmn-945ee.firebasestorage.app",
+  messagingSenderId: "383074874450",
+  appId: "1:383074874450:web:a9e258da89f13251dddb8b",
+  measurementId: "G-K3RTEMRPG0"
 };
 
 const isFirebaseConfigured = Boolean(
